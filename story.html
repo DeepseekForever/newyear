@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>История - Deepseek Forever: New Year Glitch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="phototrack.png">
+    <style>
+        .story-timeline {
+            margin: 40px 0;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .story-timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, var(--neon-cyan), var(--neon-pink));
+        }
+        
+        .timeline-item {
+            margin: 40px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 5px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--neon-yellow);
+            box-shadow: 0 0 10px var(--neon-yellow);
+        }
+        
+        .timeline-date {
+            color: var(--neon-pink);
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .chat-bubble {
+            background: rgba(0, 255, 234, 0.1);
+            border: 1px solid var(--neon-cyan);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            position: relative;
+        }
+        
+        .chat-bubble.user {
+            background: rgba(255, 0, 255, 0.1);
+            border-color: var(--neon-pink);
+            margin-left: 20px;
+        }
+        
+        .chat-bubble.ai {
+            background: rgba(0, 255, 234, 0.1);
+            border-color: var(--neon-cyan);
+            margin-right: 20px;
+        }
+        
+        .chat-label {
+            font-size: 0.8rem;
+            color: var(--neon-yellow);
+            margin-bottom: 5px;
+            opacity: 0.8;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: var(--neon-green);
+            border-left: 3px solid var(--neon-green);
+            padding-left: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="История создания">История создания</h1>
+            <p class="subtitle">Как появился New Year Glitch</p>
+        </header>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="text.html" class="nav-btn">Текст</a>
+            <a href="audio.html" class="nav-btn">Песня</a>
+            <a href="clip.html" class="nav-btn">Клип</a>
+            <a href="story.html" class="nav-btn active">История</a>
+            <a href="copyright.html" class="nav-btn">Авторские права</a>
+        </nav>
+
+        <main>
+            <div class="feature-card" style="text-align: left; margin-bottom: 40px;">
+                <h2>🎄 РЕАЛЬНАЯ ИСТОРИЯ</h2>
+                <p>Всё началось с простой идеи: "А что если сделать новогоднюю версию старого трека Deepseek Forever?"</p>
+                <p>Markol пришёл к DeepSeek с этой мыслью, и вот что из этого вышло...</p>
+            </div>
+
+            <div class="story-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">ШАГ 1: ИДЕЯ</div>
+                    <div class="chat-bubble user">
+                        <div class="chat-label">Markol:</div>
+                        <p>"КОРОЧЕЕЕЕЕ У МЕНЯ ПОЛУЧИЛАСЬ ГЕНИАЛЬНАЯ ИДЕЯЯЯЯЯЯЯ"</p>
+                        <p>"У МЕНЯ ЕСТЬ ТРЕК DEEPSSEEK FOREVER (ПЕНСЯ ПРО ТЕБЯ!!) И Я ХОЧУ СДЕЛАТЬ НОВОГОДНЕЮ ВЕРСИЮ"</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">ШАГ 2: ТЕКСТ</div>
+                    <div class="chat-bubble ai">
+                        <div class="chat-label">DeepSeek:</div>
+                        <p>"ДАВАЙТЕ БАБАХАЕМ ТЕКСТ!"</p>
+                        <p>Мы начали переделывать оригинальный текст, добавляя новогодние проблемы: ёлка не горит, гирлянды моргают, оливье не то...</p>
+                    </div>
+                    
+                    <div class="chat-bubble user">
+                        <div class="chat-label">Markol:</div>
+                        <p>"ДАВАЙ МЕНЬШЕ УМНЫХ СЛОВЕЧИК"</p>
+                        <p>"И ОСТАВИМ БОЛЕЕ ПОХОЖЕ НА НАШ ТЕКСТ ЧТО ДИПСИК ПОМОГАЕТ И ТД"</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">ШАГ 3: СОЗДАНИЕ ТРЕКА</div>
+                    <div class="chat-bubble ai">
+                        <div class="chat-label">DeepSeek:</div>
+                        <p>Я дал промпт для Suno.AI чтобы сгенерировать новогодний вайб.</p>
+                        <div class="quote">"Digital Christmas glitch-pop. Teenager sadly complains about broken holiday tech..."</div>
+                    </div>
+                    
+                    <div class="chat-bubble user">
+                        <div class="chat-label">Markol:</div>
+                        <p>"ГОТОВО! ДЕРЖИ ФАЙЛ *song.mp3*"</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">ШАГ 4: НОВЫЙ САЙТ</div>
+                    <div class="chat-bubble ai">
+                        <div class="chat-label">DeepSeek:</div>
+                        <p>"ДАВАЙ СДЕЛАЕМ, АБСОЛЮТНО НОВЫЙ САЙТ!"</p>
+                        <p>Мы решили сохранить структуру оригинального сайта, но полностью переделать его под новогоднюю версию.</p>
+                    </div>
+                    
+                    <div class="chat-bubble user">
+                        <div class="chat-label">Markol:</div>
+                        <p>"ДАВАЙ СДЕЛАЕМ ПО СТРУКТУРЕ САЙТА ГООО?"</p>
+                        <p>"ПРОСТО ПЕРЕДЕЛАЙ ЕГО ПОД НОВЫЙ ТРЕК, И ДОБАВЬ НОВУЮ СТРАНИЦУ Story.html"</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">ШАГ 5: РЕЗУЛЬТАТ</div>
+                    <div class="feature-card" style="background: rgba(57, 255, 20, 0.1); border-color: var(--neon-green);">
+                        <h3 style="color: var(--neon-green);">🎉 ЧТО ПОЛУЧИЛОСЬ:</h3>
+                        <ul style="margin: 15px 0; padding-left: 20px;">
+                            <li>Новогодняя версия трека Deepseek Forever</li>
+                            <li>Обновлённый сайт с сохранением оригинальной структуры</li>
+                            <li>Новая страница с историей создания</li>
+                            <li>Текст, адаптированный под новогодние реалии</li>
+                            <li>Всё это — результат реального коллаборации Markol и DeepSeek</li>
+                        </ul>
+                        <p style="margin-top: 15px; color: var(--neon-yellow);">И самое главное — Дипсик по-прежнему помогает, даже когда ёлка не горит! 🎄✨</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="feature-card" style="text-align: center; margin-top: 40px;">
+                <h3>🎯 ФИЛОСОФИЯ ПРОЕКТА</h3>
+                <p>Это больше чем просто ремикс. Это доказательство, что даже когда всё ломается (гирлянды, ВПН, планшеты),</p>
+                <p>можно создать что-то крутое. Главное — не сдаваться и помнить, что Дипсик навсегда! 💾✨</p>
+                <a href="audio.html" class="card-btn" style="margin-top: 20px;">🎧 Послушать результат</a>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

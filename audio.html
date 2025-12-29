@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Песня - Deepseek Forever: New Year Glitch</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="phototrack.png">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="Песня">Песня</h1>
+            <p class="subtitle">New Year Glitch Edition</p>
+        </header>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="text.html" class="nav-btn">Текст</a>
+            <a href="audio.html" class="nav-btn active">Песня</a>
+            <a href="clip.html" class="nav-btn">Клип</a>
+            <a href="story.html" class="nav-btn">История</a>
+            <a href="copyright.html" class="nav-btn">Авторские права</a>
+        </nav>
+
+        <main>
+            <div class="player-card">
+                <div class="album-art">
+                    <img src="phototrack.png" alt="Deepseek Forever: New Year Glitch">
+                </div>
+                <div class="player-controls">
+                    <h3>Deepseek Forever: New Year Glitch</h3>
+                    
+                    <audio controls style="width: 100%; margin: 20px 0;">
+                        <source src="song.mp3" type="audio/mpeg">
+                        Ваш браузер не поддерживает аудио элемент. попробуй скачать гугл хром (https://vk.cc/cSMkfG)  или фаерфокс (https://vk.cc/cSMkmL)
+                    </audio>
+                    
+                    <div class="track-info">
+                        <p>🎵 Markol & DeepSeek</p>
+                        <p>🎤 Новогодний дипсик!!!</p>
+                        <p>🎄 С ёлкой, гирляндами и багами</p>
+                        <p>⏱️ Длительность: 2:34</p>
+                        <p>📅 Релиз: Декабрь 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="download-section">
+                <a href="song.mp3" download class="download-btn">🎄 Скачать песенку!! Glitch</a>
+            </div>
+
+            <div class="feature-card" style="margin-top: 40px;">
+                <h3>🎧 О ТРЕКЕ</h3>
+                <p>Это новогодняя версия оригинального трека Deepseek Forever. Мы взяли старую версию Deepseek Forever и добавили в него новогодних проблем: сломанные гирлянды, неработающий ВПН, кислые мандарины и ёлку, которая отказывается гореть.</p>
+                <p>Но как и в оригинале, здесь есть надежда — Дипсик всё починит! 🛠️✨</p>
+                <p style="margin-top: 15px; color: var(--neon-green);"><strong>Создано:</strong> Markol (текст, идея) + DeepSeek (помощь с текстом, идеи) + ElestroneJoin (защита прав)</p>
+            </div>
+        </main>
+    </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('New Year Glitch audio page loaded');
+            
+            const audio = document.querySelector('audio');
+            if (audio) {
+                audio.addEventListener('play', function() {
+                    console.log('🎄 Новогодний глитч запущен!');
+                });
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
